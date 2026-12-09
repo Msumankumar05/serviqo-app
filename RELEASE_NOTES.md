@@ -1,0 +1,88 @@
+# SERVIQO Release Notes
+
+## v1.2 — 09 December 2026
+
+**Status:** Current public build  
+**Android package:** `com.serviqo`  
+**Version:** 1.2 (versionCode 10)  
+**Web app:** https://serviqo-app-5a680.web.app  
+**APK:** [Download from the latest release](https://github.com/Msumankumar05/serviqo-app/releases/latest)
+
+### Highlights
+
+- **Availability-first booking.** Customers see only workers who are online and available in the selected service area or within 15 km.
+- **Direct booking.** Choose a specific worker, date, optional time slot, address and job description.
+- **Broadcast requests.** Describe the job once and notify every available worker in that category nearby.
+- **First acceptance wins.** A transaction ensures that only one worker can claim a broadcast request.
+- **Free contact unlock during launch.** The booking is confirmed immediately and the worker's contact is revealed. No ₹5 payment or card details are needed.
+- **Manual address entry.** No Google Maps key is required; enter the house/flat, street, landmark, area and pincode.
+- **Cream, forest and sage design refresh.** The updated visual system is applied across the customer, worker and admin screens.
+- **13-language interface.** English, Hindi, Telugu, Tamil, Kannada, Malayalam, Marathi, Bengali, Gujarati, Punjabi, Odia, Assamese and Urdu, with right-to-left support for Urdu.
+- **Public legal pages.** Terms of Service, Privacy Policy and Data Deletion are available without signing in.
+- **Installable web app.** The PWA can be added to the home screen on Android and iPhone.
+- **Android package `com.serviqo`.** The app identity used for the Google Play release.
+
+### Booking and job flow
+
+1. A customer books a worker directly or sends a broadcast request.
+2. A direct booking is confirmed immediately during the free launch.
+3. For a broadcast, nearby available workers are notified in the app.
+4. The first worker to accept is connected to the customer.
+5. The customer calls or messages the worker and pays them directly.
+6. The job can be marked complete from either side.
+7. The customer can leave a star rating and review.
+
+### Web and Android
+
+- Web app deployed on Firebase Hosting with SPA rewrites for the legal pages.
+- Android build signed and verified as `com.serviqo`, versionCode 10, versionName 1.2.
+- Minimum Android version: 7.0 (API 24).
+- Target SDK: 36.
+- APK size: 6,915,364 bytes (about 6.6 MB).
+- APK SHA-256:
+
+```text
+0f64d16f17f3ac1adef25334d5731ac28053228fb989b4336c9b2c006dd5522c
+```
+
+### Verification performed
+
+- TypeScript check and production web build pass.
+- Dispatch tests cover same-area matching, the 15 km radius, live-offline overrides, on-call fallback, unknown areas and missing worker accounts.
+- Web QA exercised sign-in, direct booking, completion, cancellation, broadcast dispatch, account deletion and the legal pages.
+- Firestore ownership and spoofing checks passed with a disposable test account.
+- Responsive layouts checked at 320, 360, 390, 412 and 430 px.
+- Android APK and AAB signatures verified.
+
+### Known limitations
+
+- **Worker onboarding is in progress.** The public worker list may be limited or empty in some areas. The app does not show fake workers, ratings or prices.
+- **Google Play release is pending.** The direct APK is the current Android download. Uninstall it before installing the Play version later because Google Play uses its own signing key.
+- **Physical Android testing is pending.** The build is signed and verified, but final Google Sign-In, phone OTP and notification checks on a retail phone are still being completed.
+- **Notifications are in-app at launch.** The notification bell is the primary delivery channel. Closed-app push is not enabled yet.
+- **No in-app chat.** Customers and workers use phone or WhatsApp after a booking is confirmed.
+- **No live GPS tracking.** Addresses are entered manually and there is no live technician map at launch.
+- **No native iOS app.** The web app works in Safari on iPhone.
+- **Payments are dormant.** Contact unlock is free. The ₹5 UPI/UTR flow is implemented but disabled during the launch.
+
+### Install or update
+
+1. Download `SERVIQO-v1.2.apk` from the [release page](https://github.com/Msumankumar05/serviqo-app/releases/latest).
+2. Open the file on an Android 7.0+ phone.
+3. Allow installs from your browser or file manager if prompted.
+4. Install and open SERVIQO.
+
+For the web version, open https://serviqo-app-5a680.web.app.
+
+### Support
+
+- **Email:** [sankeryadpolaki@gmail.com](mailto:sankeryadpolaki@gmail.com)
+- **Issues:** [Open a support issue](https://github.com/Msumankumar05/serviqo-app/issues)
+- **User guide:** [USER_GUIDE.md](USER_GUIDE.md)
+- **FAQ:** [FAQ.md](FAQ.md)
+
+---
+
+## About versioning
+
+v1.2 is the first public build. Future releases will be published as new GitHub releases with updated notes, checksums and installation instructions.
