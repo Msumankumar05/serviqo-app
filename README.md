@@ -29,27 +29,27 @@ SERVIQO connects you with independent local workers who are available in your ar
 
 ### Android APK
 
-[**Download SERVIQO-v1.2.apk →**](https://github.com/Msumankumar05/serviqo-app/releases/download/v1.2/SERVIQO-v1.2.apk) · [All releases](https://github.com/Msumankumar05/serviqo-app/releases)
+[**Download SERVIQO-v1.2.1.apk →**](https://github.com/Msumankumar05/serviqo-app/releases/download/v1.2.1/SERVIQO-v1.2.1.apk) · [All releases](https://github.com/Msumankumar05/serviqo-app/releases)
 
 | | |
 |---|---|
-| Version | 1.2 (versionCode 10) |
+| Version | 1.2.1 (versionCode 11) |
 | Package | `com.serviqo` |
-| Download size | 6.6 MB (6,915,364 bytes) |
+| Download size | 6.6 MB (6,918,068 bytes) |
 | Requires | Android 7.0 or newer |
 | Price | Free during launch |
 
 **Install steps**
 
 1. Open the download link on your Android phone.
-2. Open the downloaded `SERVIQO-v1.2.apk` file.
+2. Open the downloaded `SERVIQO-v1.2.1.apk` file.
 3. If prompted, allow your browser or file manager to install unknown apps.
 4. Tap **Install**, then open **SERVIQO**.
 
 The APK is signed. The release page publishes its SHA-256 checksum so you can verify the download:
 
 ```text
-0f64d16f17f3ac1adef25334d5731ac28053228fb989b4336c9b2c006dd5522c
+5ce737edc6953a7158fe764e4f84b4ac358941499b63f4ebd14534134248342b
 ```
 
 > **Google Play:** the Play Store release is in preparation. When it is live, this page will link to it. If you install the direct APK now, uninstall it before installing the Play version later — Google Play uses its own app-signing key.
@@ -171,7 +171,7 @@ Worker coverage is growing. If no worker is available in your area, please check
 - **[Data Deletion](https://serviqo-app-5a680.web.app/data-deletion)** — request deletion without opening the app.
 - **[Security policy](SECURITY.md)** — how to report a vulnerability.
 
-Customer contact details are not shown publicly. For a broadcast request, workers can see the request summary — customer name, service area and problem description — before accepting. The full address and phone number are available after a worker accepts. Worker contact details are revealed to the customer after a booking is confirmed.
+The current Android **v1.2.1** build includes the December 10, 2026 policy. Customer contact details are not shown publicly. For a broadcast request, workers can see the request summary — customer name, service area and problem description — before accepting. The full address and phone number are available after a worker accepts. Worker contact details are revealed to the customer after a booking is confirmed.
 
 ## FAQ
 
@@ -194,6 +194,13 @@ More answers: **[FAQ.md](FAQ.md)** · Step-by-step help: **[USER_GUIDE.md](USER_
 
 ## Release notes
 
+**v1.2.1** — 10 December 2026
+
+- Updated in-app Privacy Policy, effective **December 10, 2026** (15 sections).
+- Official privacy and support email is now **serviqoapp@gmail.com**.
+- Includes all v1.2 booking, worker and language features.
+- Android version 1.2.1 (versionCode 11), package `com.serviqo`.
+
 **v1.2** — 09 December 2026
 
 - Availability-first direct booking and broadcast requests.
@@ -203,7 +210,6 @@ More answers: **[FAQ.md](FAQ.md)** · Step-by-step help: **[USER_GUIDE.md](USER_
 - Cream, forest and sage visual refresh across the app.
 - 13-language interface, including Odia.
 - Public Terms, Privacy and Data Deletion pages.
-- Privacy Policy updated **December 10, 2026**.
 - Android package `com.serviqo`.
 
 See **[RELEASE_NOTES.md](RELEASE_NOTES.md)** for details.

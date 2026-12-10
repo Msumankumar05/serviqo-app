@@ -2,7 +2,7 @@
 
 This guide explains how to install SERVIQO, book a worker, use the broadcast request, manage bookings and apply to work as a service partner.
 
-**App version:** 1.2 (versionCode 10)  
+**App version:** 1.2.1 (versionCode 11)  
 **Android requirement:** Android 7.0 or newer  
 **Web app:** https://serviqo-app-5a680.web.app
 
@@ -13,7 +13,7 @@ This guide explains how to install SERVIQO, book a worker, use the broadcast req
 ### Android APK
 
 1. Open the [latest release](https://github.com/Msumankumar05/serviqo-app/releases/latest) on your Android phone.
-2. Download `SERVIQO-v1.2.apk`.
+2. Download `SERVIQO-v1.2.1.apk`.
 3. Open the file from your browser's download notification or your file manager.
 4. If Android asks, allow your browser or file manager to **install unknown apps**.
 5. Tap **Install**.

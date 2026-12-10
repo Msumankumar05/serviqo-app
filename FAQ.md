@@ -44,7 +44,7 @@ Android 7.0 (API 24) or newer.
 
 ### How big is the download?
 
-About 6.6 MB (6,915,364 bytes) for the current APK.
+About 6.6 MB (6,918,068 bytes) for the current APK.
 
 ### Can I use SERVIQO without giving location access?
 

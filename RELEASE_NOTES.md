@@ -1,12 +1,58 @@
 # SERVIQO Release Notes
 
-## v1.2 — 09 December 2026
+## v1.2.1 — 10 December 2026
 
 **Status:** Current public build  
 **Android package:** `com.serviqo`  
+**Version:** 1.2.1 (versionCode 11)  
+**Web app:** https://serviqo-app-5a680.web.app  
+**APK:** [Download SERVIQO-v1.2.1.apk](https://github.com/Msumankumar05/serviqo-app/releases/download/v1.2.1/SERVIQO-v1.2.1.apk)
+
+### What's new
+
+- **Updated Privacy Policy.** The in-app policy is now the December 10, 2026 version, with 15 sections covering collection, use, sharing, retention, deletion, permissions and user rights.
+- **Official support email.** Privacy, Terms and Data Deletion now use **serviqoapp@gmail.com**.
+- **PWA cache refresh.** The web app cache is now `serviqo-pwa-v13`.
+- **All v1.2 features included.** Availability-first booking, broadcast requests, first acceptance wins, free launch contact unlock, manual address entry, 13 languages and the cream/forest/sage design.
+
+### Web and Android
+
+- Android build signed and verified as `com.serviqo`, versionCode 11, versionName 1.2.1.
+- Minimum Android version: 7.0 (API 24).
+- Target SDK: 36.
+- APK size: 6,918,068 bytes (about 6.6 MB).
+- APK SHA-256:
+
+```text
+5ce737edc6953a7158fe764e4f84b4ac358941499b63f4ebd14534134248342b
+```
+
+- Play AAB SHA-256:
+
+```text
+728f326283940f64c1a1268a4f56dc7f9ff5d4ca533a1ef29e6582eb111437bb
+```
+
+### Install or update
+
+1. Download `SERVIQO-v1.2.1.apk` from the [release page](https://github.com/Msumankumar05/serviqo-app/releases/latest).
+2. Open the file on an Android 7.0+ phone.
+3. Allow installs from your browser or file manager if prompted.
+4. Install and open SERVIQO.
+
+Existing v1.2 sideload users can install this build as an update because it is signed with the same key.
+
+For the web version, open https://serviqo-app-5a680.web.app.
+
+---
+
+## v1.2 — 09 December 2026
+
+**Status:** Previous public build  
+**Android package:** `com.serviqo`  
 **Version:** 1.2 (versionCode 10)  
 **Web app:** https://serviqo-app-5a680.web.app  
-**APK:** [Download from the latest release](https://github.com/Msumankumar05/serviqo-app/releases/latest)
+**APK:** [Download from the v1.2 release](https://github.com/Msumankumar05/serviqo-app/releases/tag/v1.2)
 
 ### Highlights
 
@@ -67,7 +113,7 @@
 
 ### Install or update
 
-1. Download `SERVIQO-v1.2.apk` from the [release page](https://github.com/Msumankumar05/serviqo-app/releases/latest).
+1. Download `SERVIQO-v1.2.apk` from the [v1.2 release](https://github.com/Msumankumar05/serviqo-app/releases/tag/v1.2).
 2. Open the file on an Android 7.0+ phone.
 3. Allow installs from your browser or file manager if prompted.
 4. Install and open SERVIQO.
@@ -91,10 +137,10 @@ The SERVIQO Privacy Policy was updated with an effective date of **December 10, 
 - **Markdown copy:** [PRIVACY_POLICY.md](PRIVACY_POLICY.md)
 - **Official privacy and support email:** **serviqoapp@gmail.com**
 
-The web app and public legal pages already show the updated policy. The current v1.2 APK keeps the policy text it shipped with; a future Android build will include the updated text.
+The web app, public legal pages and the current **v1.2.1 Android build** all include the updated policy. The older v1.2 APK keeps the policy text it shipped with.
 
 ---
 
 ## About versioning
 
-v1.2 is the first public build. Future releases will be published as new GitHub releases with updated notes, checksums and installation instructions.
+v1.2 was the first public build. v1.2.1 adds the December 10, 2026 privacy policy. Future releases will be published as new GitHub releases with updated notes, checksums and installation instructions.
