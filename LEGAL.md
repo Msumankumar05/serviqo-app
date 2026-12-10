@@ -2,11 +2,13 @@
 
 SERVIQO is a local services marketplace for Odisha, India. The authoritative legal documents are hosted on the SERVIQO website:
 
-| Document | Link |
-|---|---|
-| **Terms of Service** | https://serviqo-app-5a680.web.app/terms-of-service |
-| **Privacy Policy** | https://serviqo-app-5a680.web.app/privacy-policy |
-| **Data Deletion** | https://serviqo-app-5a680.web.app/data-deletion |
+| Document | Hosted link | Markdown copy |
+|---|---|---|
+| **Terms of Service** | https://serviqo-app-5a680.web.app/terms-of-service | — |
+| **Privacy Policy** | https://serviqo-app-5a680.web.app/privacy-policy | [PRIVACY_POLICY.md](PRIVACY_POLICY.md) |
+| **Data Deletion** | https://serviqo-app-5a680.web.app/data-deletion | — |
+
+The Privacy Policy is effective **December 10, 2026** (last updated December 10, 2026).
 
 ## Key points
 
@@ -22,6 +24,6 @@ The hosted documents are the authoritative version. If this summary differs from
 
 ## Questions
 
-For legal, privacy or data-deletion questions, email **sankeryadpolaki@gmail.com**.
+For legal, privacy or data-deletion questions, email **serviqoapp@gmail.com**.
 
 For security reports, see [SECURITY.md](SECURITY.md).

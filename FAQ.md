@@ -112,7 +112,7 @@ Payment is agreed directly with the worker. Use whatever method you both agree o
 
 ### What if I have a problem with a worker?
 
-Report it to **sankeryadpolaki@gmail.com**. Include the booking ID and a short description. Do not post another person's private details publicly. You can also leave an honest rating after completion.
+Report it to **serviqoapp@gmail.com**. Include the booking ID and a short description. Do not post another person's private details publicly. You can also leave an honest rating after completion.
 
 ---
 
@@ -164,7 +164,7 @@ The web app can open its cached shell offline, but live availability, bookings a
 
 ### How do I report a bug or security issue?
 
-For a bug, open a [support issue](https://github.com/Msumankumar05/serviqo-app/issues) or email **sankeryadpolaki@gmail.com**. For a security vulnerability, follow the [security policy](SECURITY.md) and do not post exploit details publicly.
+For a bug, open a [support issue](https://github.com/Msumankumar05/serviqo-app/issues) or email **serviqoapp@gmail.com**. For a security vulnerability, follow the [security policy](SECURITY.md) and do not post exploit details publicly.
 
 ### Why is the app not on Google Play yet?
 
@@ -183,7 +183,7 @@ Yes. Open the web app in a modern desktop browser.
 ## How do I get help?
 
 - **User guide:** [USER_GUIDE.md](USER_GUIDE.md)
-- **Email:** [sankeryadpolaki@gmail.com](mailto:sankeryadpolaki@gmail.com)
+- **Email:** [serviqoapp@gmail.com](mailto:serviqoapp@gmail.com)
 - **Issues:** [Open a support issue](https://github.com/Msumankumar05/serviqo-app/issues)
 - **Web app:** https://serviqo-app-5a680.web.app
 - **Release notes:** [RELEASE_NOTES.md](RELEASE_NOTES.md)

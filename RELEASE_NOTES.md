@@ -76,10 +76,22 @@ For the web version, open https://serviqo-app-5a680.web.app.
 
 ### Support
 
-- **Email:** [sankeryadpolaki@gmail.com](mailto:sankeryadpolaki@gmail.com)
+- **Email:** [serviqoapp@gmail.com](mailto:serviqoapp@gmail.com)
 - **Issues:** [Open a support issue](https://github.com/Msumankumar05/serviqo-app/issues)
 - **User guide:** [USER_GUIDE.md](USER_GUIDE.md)
 - **FAQ:** [FAQ.md](FAQ.md)
+
+---
+
+## Privacy policy update — 10 December 2026
+
+The SERVIQO Privacy Policy was updated with an effective date of **December 10, 2026**. It covers the information SERVIQO collects, how it is used and shared, data retention, account deletion, permissions and user rights.
+
+- **Hosted policy:** https://serviqo-app-5a680.web.app/privacy-policy
+- **Markdown copy:** [PRIVACY_POLICY.md](PRIVACY_POLICY.md)
+- **Official privacy and support email:** **serviqoapp@gmail.com**
+
+The web app and public legal pages already show the updated policy. The current v1.2 APK keeps the policy text it shipped with; a future Android build will include the updated text.
 
 ---
 

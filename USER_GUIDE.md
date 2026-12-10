@@ -351,7 +351,7 @@ Firebase requires a recent login for sensitive actions. Sign in again with your 
 - Pay the worker directly after the service unless you have agreed otherwise.
 - Do not post another person's phone number, address or personal details in a review or support request.
 - Use the in-app **Call** or **WhatsApp** action to contact the worker assigned to your booking.
-- Report a problem to **sankeryadpolaki@gmail.com**.
+- Report a problem to **serviqoapp@gmail.com**.
 
 Legal pages:
 
@@ -364,6 +364,6 @@ Legal pages:
 ## 15. Need more help?
 
 - **FAQ:** [FAQ.md](FAQ.md)
-- **Email:** [sankeryadpolaki@gmail.com](mailto:sankeryadpolaki@gmail.com)
+- **Email:** [serviqoapp@gmail.com](mailto:serviqoapp@gmail.com)
 - **Issues:** [Open a support issue](https://github.com/Msumankumar05/serviqo-app/issues)
 - **Release notes:** [RELEASE_NOTES.md](RELEASE_NOTES.md)

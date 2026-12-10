@@ -166,7 +166,7 @@ Worker coverage is growing. If no worker is available in your area, please check
 
 ## Privacy and safety
 
-- **[Privacy Policy](https://serviqo-app-5a680.web.app/privacy-policy)** — what SERVIQO collects and how it is used.
+- **[Privacy Policy](PRIVACY_POLICY.md)** ([hosted version](https://serviqo-app-5a680.web.app/privacy-policy)) — what SERVIQO collects and how it is used. Effective **December 10, 2026**.
 - **[Terms of Service](https://serviqo-app-5a680.web.app/terms-of-service)** — the rules for using the marketplace.
 - **[Data Deletion](https://serviqo-app-5a680.web.app/data-deletion)** — request deletion without opening the app.
 - **[Security policy](SECURITY.md)** — how to report a vulnerability.
@@ -203,13 +203,14 @@ More answers: **[FAQ.md](FAQ.md)** · Step-by-step help: **[USER_GUIDE.md](USER_
 - Cream, forest and sage visual refresh across the app.
 - 13-language interface, including Odia.
 - Public Terms, Privacy and Data Deletion pages.
+- Privacy Policy updated **December 10, 2026**.
 - Android package `com.serviqo`.
 
 See **[RELEASE_NOTES.md](RELEASE_NOTES.md)** for details.
 
 ## Support
 
-- **Email:** [sankeryadpolaki@gmail.com](mailto:sankeryadpolaki@gmail.com)
+- **Email:** [serviqoapp@gmail.com](mailto:serviqoapp@gmail.com)
 - **Issues:** [Open a support issue](https://github.com/Msumankumar05/serviqo-app/issues)
 - **Web app:** https://serviqo-app-5a680.web.app
 
